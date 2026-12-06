@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+# Block private areas and framework internals
+Disallow: /storage/
+Disallow: /vendor/
+Disallow: /bootstrap/cache/
+
+# Localized sitemap with hreflang alternates
+Sitemap: https://shelly-maroc.ma/sitemap.xml

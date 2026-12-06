@@ -1,0 +1,552 @@
+<?php
+
+return [
+    'common' => [
+        'language' => 'Language',
+        'skip' => 'Skip to main content',
+        'menu' => 'Open menu',
+        'close' => 'Close',
+        'call' => 'Call',
+        'email' => 'Email',
+        'learn_more' => 'Learn more',
+        'discover' => 'Discover',
+        'view_all' => 'View all',
+        'request_quote' => 'Request a quote',
+        'contact_us' => 'Contact us',
+        'from' => 'From',
+        'currency' => 'MAD',
+        'home' => 'Home',
+        'read_more' => 'Read more',
+        'download' => 'Download',
+        'whatsapp' => 'WhatsApp',
+        'response_time' => 'Reply within 24 business hours',
+        'warranty' => '2-year warranty',
+        'support' => 'Local support',
+        'all' => 'All',
+        'optional' => 'optional',
+        'back_home' => 'Back to home',
+    ],
+
+    'nav' => [
+        'home' => 'Home',
+        'products' => 'Products',
+        'use_cases' => 'Use cases',
+        'app' => 'Shelly App',
+        'quote' => 'Free quote',
+        'contact' => 'Contact',
+        'cta' => 'Get a quote',
+    ],
+
+    'meta' => [
+        'home' => [
+            'title' => 'Shelly Morocco — Smart home made simple, no hub required | Free quote',
+            'description' => 'Discover Shelly in Morocco: smart relays, sensors, lighting, plugs and energy meters. Simple installation, no hub required, compatible with Alexa, Google Home and Apple Home. Free quote within 24 hours.',
+        ],
+        'products' => [
+            'title' => 'Shelly products in Morocco — Relays, sensors, lighting | Shelly Morocco',
+            'description' => 'Browse the full Shelly catalogue in Morocco: Shelly Plus 1PM, Plus Plug S, Dimmer 2, sensors, DIN modules and energy meters. Prices in MAD and free quotes.',
+        ],
+        'use_cases' => [
+            'title' => 'Shelly use cases — Home, office, hotel | Shelly Morocco',
+            'description' => 'See how Shelly is used every day: smart lighting, energy savings, security, comfort and automation for homes, offices, shops and hotels.',
+        ],
+        'app' => [
+            'title' => 'Shelly App — Control your home from your phone | Shelly Morocco',
+            'description' => 'The Shelly app brings all your devices together: remote control, scenes, schedules, energy monitoring and instant alerts. Available on iOS and Android.',
+        ],
+        'quote' => [
+            'title' => 'Request a free Shelly quote in Morocco | Shelly Morocco',
+            'description' => 'Get a tailored quote for your Shelly smart home project in Morocco. Free assessment, genuine hardware, partner installers and a reply within 24 hours.',
+        ],
+        'contact' => [
+            'title' => 'Contact Shelly Morocco — Casablanca | Shelly Morocco',
+            'description' => 'A question about a Shelly product or a smart home project? Contact the Shelly Morocco team in Casablanca by phone, WhatsApp or email.',
+        ],
+    ],
+
+    'home' => [
+        'hero' => [
+            'eyebrow' => 'Smart home, made simple in Morocco',
+            'title' => 'Make your home <em>smarter</em>,<br>without the heavy work.',
+            'text' => 'Control lighting, heating and security from your phone. Shelly modules fit behind your existing switches and work without a hub.',
+            'primary' => 'Explore products',
+            'secondary' => 'Request a quote',
+            'pill_1' => 'No hub required',
+            'pill_2' => '15-minute setup',
+            'pill_3' => 'Matter compatible',
+        ],
+        'stats' => [
+            'products' => 'Shelly products',
+            'devices' => 'Devices deployed',
+            'cities' => 'Cities covered',
+            'response' => 'Quote response time',
+        ],
+        'featured' => [
+            'eyebrow' => 'Shelly Morocco selection',
+            'title' => 'Our most requested products',
+            'text' => 'Reliable, discreet modules that work with the voice assistants you already use.',
+            'cta' => 'Browse the full catalogue',
+        ],
+        'benefits' => [
+            'eyebrow' => 'Why Shelly',
+            'title' => 'Small in size, big on possibilities',
+            'text' => 'Shelly smart home technology fits your existing home, with no major work and no mandatory subscription.',
+            'items' => [
+                'no_hub' => [
+                    'title' => 'No hub required',
+                    'text' => 'Each device connects directly over Wi-Fi. No expensive central gateway to install.',
+                ],
+                'compatible' => [
+                    'title' => 'Open ecosystem',
+                    'text' => 'Works with Alexa, Google Home, Apple Home, SmartThings and Matter.',
+                ],
+                'energy' => [
+                    'title' => 'Energy savings',
+                    'text' => 'Track consumption in real time and automate energy-hungry appliances.',
+                ],
+                'privacy' => [
+                    'title' => 'Your data, your rules',
+                    'text' => 'Local or cloud mode: you decide where your home data lives.',
+                ],
+            ],
+        ],
+        'usecases' => [
+            'eyebrow' => 'Use cases',
+            'title' => 'A solution for every space',
+            'text' => 'Home, apartment, office or shop: build the automations that fit the way you live.',
+            'cta' => 'Explore use cases',
+        ],
+        'app' => [
+            'eyebrow' => 'Shelly App',
+            'title' => 'Your whole home, in one app',
+            'text' => 'Scenes, schedules, energy monitoring and alerts: stay in control wherever you are.',
+            'cta' => 'Discover the app',
+            'bullets' => [
+                'control' => 'Remote control',
+                'accessories' => 'Accessories',
+                'scenes' => 'Scenes and schedules',
+                'energy' => 'Energy monitoring',
+            ],
+        ],
+        'compat' => [
+            'eyebrow' => 'Open ecosystem',
+            'title' => 'Your favourite devices, connected together',
+            'text' => 'Shelly works with Alexa, Google Home, Apple Home, SmartThings and Matter. Your automations stay flexible.',
+        ],
+        'cta' => [
+            'eyebrow' => 'Let’s talk about your project',
+            'title' => 'A clear quote, free and without obligation',
+            'text' => 'Tell us what you need in a few minutes. Our team replies within 24 business hours with a tailored proposal.',
+            'button' => 'Request a quote',
+            'secondary' => 'Contact us',
+        ],
+    ],
+
+    'products' => [
+        'eyebrow' => 'Shelly Morocco catalogue',
+        'title' => 'Shelly products for every need',
+        'intro' => 'Browse the full Shelly collection. MAD prices are shown where available; contact us to check current availability and ordering.',
+        'grid_title' => 'All our Shelly products',
+        'filters_label' => 'Filter by category',
+        'description_fallback' => 'Explore :name, a Shelly product in our :category range. Contact Shelly Maroc for product guidance, availability and ordering options.',
+        'results' => ':count products in the catalogue',
+        'all_filters' => 'All filters',
+        'filter_product_type' => 'Product type',
+        'filter_technology' => 'Technology & features',
+        'clear_filters' => 'Clear filters',
+        'sort_by' => 'Sort by',
+        'sort_featured' => 'Featured',
+        'sort_name_asc' => 'Alphabetically, A-Z',
+        'sort_name_desc' => 'Alphabetically, Z-A',
+        'sort_price_asc' => 'Price, low to high',
+        'sort_price_desc' => 'Price, high to low',
+        'whatsapp_order' => 'Order on WhatsApp',
+        'whatsapp_pending' => 'WhatsApp ordering will be available once the number is configured.',
+        'whatsapp_product_message' => 'Hello, I would like to order: :product',
+        'whatsapp_catalog_message' => 'Hello, I would like to order products from the Shelly Maroc catalogue.',
+        'price_from' => 'From',
+        'details' => 'Price on request',
+        'in_stock' => 'In stock',
+        'out_of_stock' => 'Out of stock',
+        'quote_note' => 'Indicative prices in MAD; installation is not included. Availability may vary.',
+        'empty' => 'No products in this category.',
+        'categories' => [
+            'all' => 'All products',
+            'relays' => 'Relays & switches',
+            'lighting' => 'Lighting',
+            'energy' => 'Plugs & energy',
+            'security' => 'Security',
+            'climate' => 'Sensors & climate',
+            'control' => 'Controllers',
+            'accessories' => 'Accessories',
+        ],
+        'tags' => [
+            'wifi' => 'Wi-Fi',
+            'zigbee' => 'Zigbee',
+            'matter' => 'Matter',
+            'bluetooth' => 'Bluetooth',
+            'metering' => 'Power metering',
+            '16a' => '16 A',
+            '8a' => '8 A',
+            '1ch' => '1 channel',
+            '2ch' => '2 channels',
+            '4ch' => '4 inputs',
+            'din' => 'DIN rail',
+            'dimmable' => 'Dimmer',
+            'no_neutral' => 'No neutral',
+            'rgbw' => 'RGBW',
+            'e27' => 'E27',
+            '3phase' => 'Three-phase',
+            'clamp' => 'Clamp meters',
+            'battery' => 'Battery',
+            'smoke' => 'Smoke detection',
+            'motion' => 'Motion',
+            'contact' => 'Open/close',
+            'water' => 'Water detection',
+            'temperature' => 'Temperature',
+            'humidity' => 'Humidity',
+            'heating' => 'Heating',
+            'scenes' => 'Scenes',
+            'display' => 'Touchscreen',
+        ],
+        'help' => [
+            'title' => 'Not sure which product to choose?',
+            'text' => 'Tell us about your project and we will recommend the right products for your home or business.',
+            'cta' => 'Get advice',
+        ],
+        'detail' => [
+            'overview' => 'Overview',
+            'specs' => 'Technical specifications',
+            'related' => 'Complete your setup',
+            'quote' => 'Request a quote',
+            'contact' => 'Ask a question',
+            'sku' => 'SKU',
+            'category' => 'Category',
+            'back' => 'Back to catalog',
+            'gallery' => 'Product photos',
+            'price_note' => 'Indicative price in MAD, installation excluded.',
+            'available' => 'Available in Morocco',
+            'tags_label' => 'Highlights',
+        ],
+
+    ],
+
+    'use_cases' => [
+        'eyebrow' => 'Practical ideas',
+        'title' => 'Shelly use cases',
+        'intro' => 'From a single home to a professional building, discover how Shelly simplifies daily life and reduces energy use.',
+        'sectors_title' => 'By type of space',
+        'sectors' => [
+            'home' => [
+                'title' => 'House & villa',
+                'text' => 'Lighting, heating, security and energy savings: a home that adapts to your rhythm.',
+            ],
+            'apartment' => [
+                'title' => 'Apartment',
+                'text' => 'Solutions without major work, ideal for rentals and quick renovations.',
+            ],
+            'business' => [
+                'title' => 'Office & coworking',
+                'text' => 'Manage lighting, air conditioning and access in your workspaces.',
+            ],
+            'commerce' => [
+                'title' => 'Shop & restaurant',
+                'text' => 'Windows, signage and equipment controlled remotely with time-based scenes.',
+            ],
+            'hotel' => [
+                'title' => 'Hotel & riad',
+                'text' => 'Guest comfort, energy management and simpler maintenance, room by room.',
+            ],
+            'industry' => [
+                'title' => 'Industry & buildings',
+                'text' => 'DIN modules and three-phase meters for professional installations.',
+            ],
+        ],
+        'scenarios_title' => 'Everyday scenarios',
+        'scenarios' => [
+            'lighting' => [
+                'title' => 'Smart lighting',
+                'text' => 'Switch on, dim and schedule your lights based on presence and natural light.',
+            ],
+            'energy' => [
+                'title' => 'Energy control',
+                'text' => 'Track each circuit and switch off unnecessary devices to lower your bill.',
+            ],
+            'security' => [
+                'title' => 'Security & peace of mind',
+                'text' => 'Detect leaks, smoke and intrusions, and get an instant alert.',
+            ],
+            'comfort' => [
+                'title' => 'Comfort & climate',
+                'text' => 'Schedule heating, ventilation and blinds for a home that always feels right.',
+            ],
+        ],
+        'results_title' => 'The concrete benefits',
+        'results' => [
+            'savings' => [
+                'value' => 'Up to 30%',
+                'label' => 'potential energy savings',
+            ],
+            'response' => [
+                'value' => '24 h',
+                'label' => 'to receive your quote',
+            ],
+            'warranty' => [
+                'value' => '2 years',
+                'label' => 'warranty on hardware',
+            ],
+            'nohub' => [
+                'value' => '100%',
+                'label' => 'no mandatory hub',
+            ],
+        ],
+        'cta' => [
+            'title' => 'Your project deserves a tailored solution',
+            'text' => 'Share your needs with our team and get a clear, free and no-obligation recommendation.',
+            'button' => 'Request a quote',
+        ],
+    ],
+
+    'app' => [
+        'eyebrow' => 'Shelly App',
+        'title' => 'Your home in your pocket',
+        'text' => 'Control, schedule and monitor all your Shelly devices from a simple, clear and secure interface.',
+        'download' => [
+            'ios' => 'Download on the App Store',
+            'android' => 'Get it on Google Play',
+            'qr' => 'Scan the QR code with your phone',
+        ],
+        'features_title' => 'Everything you need, in one place',
+        'features' => [
+            'control' => [
+                'title' => 'Full control',
+                'text' => 'All your devices in a single app, wherever you are.',
+            ],
+            'scenes' => [
+                'title' => 'Scenes & schedules',
+                'text' => 'Create routines based on time, sunrise or presence.',
+            ],
+            'energy' => [
+                'title' => 'Energy monitoring',
+                'text' => 'See real-time consumption and spot the appliances that use the most.',
+            ],
+            'notifications' => [
+                'title' => 'Instant alerts',
+                'text' => 'Get notified about leaks, smoke or unusual activity.',
+            ],
+            'voice' => [
+                'title' => 'Voice control',
+                'text' => 'Compatible with Alexa, Google Assistant and Siri.',
+            ],
+            'privacy' => [
+                'title' => 'Local or cloud',
+                'text' => 'Your data stays with you: choose local mode or the cloud.',
+            ],
+        ],
+        'steps_title' => 'Ready in three steps',
+        'steps' => [
+            'download' => [
+                'title' => 'Download the app',
+                'text' => 'Free on the App Store and Google Play.',
+            ],
+            'pair' => [
+                'title' => 'Add your devices',
+                'text' => 'Scan the device QR code and it is recognised in seconds.',
+            ],
+            'automate' => [
+                'title' => 'Create your scenes',
+                'text' => 'Schedule your routines and let your home work for you.',
+            ],
+        ],
+        'compatibility_title' => 'Works with your assistants',
+        'compatibility_text' => 'Connect Shelly to Alexa, Google Home, Apple Home, SmartThings and Matter. You keep your choice of ecosystem.',
+        'faq_title' => 'Frequently asked questions',
+        'faq' => [
+            'free' => [
+                'q' => 'Is the app free?',
+                'a' => 'Yes, the Shelly app is free on iOS and Android. No subscription is required to control your devices.',
+            ],
+            'offline' => [
+                'q' => 'Can I control devices without the internet?',
+                'a' => 'Yes. In local mode, your devices remain available on your Wi-Fi network even without an internet connection.',
+            ],
+            'voice' => [
+                'q' => 'Which voice assistants are supported?',
+                'a' => 'Shelly works with Amazon Alexa, Google Assistant, Apple Home and Siri through the official integrations.',
+            ],
+            'data' => [
+                'q' => 'Is my data secure?',
+                'a' => 'You choose between local storage and the cloud. Communications are encrypted and you stay in control.',
+            ],
+        ],
+        'cta' => [
+            'title' => 'Take control of your home',
+            'text' => 'Download the Shelly app and start with a single device.',
+            'button' => 'Explore products',
+        ],
+    ],
+
+    'quote' => [
+        'eyebrow' => 'Free quote',
+        'title' => 'Let’s talk about your project',
+        'text' => 'House, apartment, office or professional building: tell us what you need and receive a tailored proposal within 24 business hours.',
+        'benefits_title' => 'Why choose Shelly Maroc',
+        'benefits' => [
+            'study' => [
+                'title' => 'Free assessment',
+                'text' => 'We review your needs with no obligation.',
+            ],
+            'authentic' => [
+                'title' => 'Genuine hardware',
+                'text' => 'Original Shelly products with a 2-year warranty.',
+            ],
+            'installers' => [
+                'title' => 'Partner installers',
+                'text' => 'A network of vetted professionals across Morocco.',
+            ],
+            'warranty' => [
+                'title' => 'Local support',
+                'text' => 'Advice, configuration and after-sales support.',
+            ],
+        ],
+        'process_title' => 'How it works',
+        'process' => [
+            'describe' => [
+                'title' => 'Describe your project',
+                'text' => 'Fill in the form in just a few minutes.',
+            ],
+            'study' => [
+                'title' => 'We review your needs',
+                'text' => 'Our team selects the right products and options.',
+            ],
+            'receive' => [
+                'title' => 'Receive your quote',
+                'text' => 'A clear proposal within 24 business hours, with no obligation.',
+            ],
+        ],
+        'form' => [
+            'title' => 'Tell us about your project',
+            'text' => 'The more detail you share, the more relevant our proposal will be.',
+            'products_placeholder' => 'E.g. living room lighting, heating, electrical panel…',
+            'message_placeholder' => 'Surface area, number of rooms, constraints, timeline…',
+            'submit' => 'Send my request',
+            'success' => 'Thank you! Your quote request has been sent. Our team will reply within 24 business hours.',
+            'type_quote' => 'Quote request',
+            'no_message' => 'No additional message.',
+            'project_type_placeholder' => 'Select a project type',
+            'project_types' => [
+                'home' => 'House / villa',
+                'apartment' => 'Apartment',
+                'business' => 'Office / shop',
+                'hotel' => 'Hotel / riad',
+                'industry' => 'Industry / building',
+                'other' => 'Other',
+            ],
+        ],
+        'aside' => [
+            'title' => 'Need to talk it through?',
+            'text' => 'Our team helps you choose the right products and plan the installation.',
+            'coverage_title' => 'Coverage area',
+            'coverage' => 'Casablanca, Rabat, Marrakech, Tangier and everywhere in Morocco.',
+            'hours_title' => 'Opening hours',
+            'hours' => 'Monday – Friday, 9am – 6pm',
+        ],
+        'faq_title' => 'Frequently asked questions',
+        'faq' => [
+            'free' => [
+                'q' => 'Is the quote really free?',
+                'a' => 'Yes. Reviewing your project and preparing the quote are completely free and without obligation.',
+            ],
+            'delay' => [
+                'q' => 'How quickly will I hear back?',
+                'a' => 'We reply within 24 business hours. For complex projects, we may contact you to clarify a few details.',
+            ],
+            'install' => [
+                'q' => 'Do you also handle installation?',
+                'a' => 'Yes, we work with a network of partner installers in Morocco. We can coordinate installation and configuration.',
+            ],
+        ],
+    ],
+
+    'contact' => [
+        'eyebrow' => 'Contact',
+        'title' => 'We are here to help',
+        'text' => 'A question about a product, a project or a partnership? Write to us or give us a call, we reply quickly.',
+        'cards' => [
+            'email' => 'Email',
+            'phone' => 'Phone',
+            'whatsapp' => 'WhatsApp',
+            'address' => 'Address',
+            'hours' => 'Opening hours',
+        ],
+        'form' => [
+            'title' => 'Send a message',
+            'text' => 'Fill in the form and we will get back to you within 24 business hours.',
+            'subject_placeholder' => 'Subject of your message',
+            'message_placeholder' => 'Your message…',
+            'submit' => 'Send message',
+            'success' => 'Thank you! Your message has been sent. We will reply within 24 business hours.',
+            'type_contact' => 'Contact message',
+        ],
+        'office' => [
+            'title' => 'Showroom & office',
+            'text' => 'We welcome you by appointment to discover the products and discuss your project.',
+            'map' => 'View on Google Maps',
+            'hours' => 'Monday – Friday, 9am – 6pm',
+        ],
+        'partners' => [
+            'title' => 'Are you an installer or reseller?',
+            'text' => 'Join our Shelly partner network in Morocco and benefit from dedicated terms.',
+            'cta' => 'Become a partner',
+        ],
+    ],
+
+    'form' => [
+        'name' => 'Full name',
+        'email' => 'Email address',
+        'phone' => 'Phone',
+        'city' => 'City',
+        'project_type' => 'Project type',
+        'subject' => 'Subject',
+        'products' => 'Products or rooms involved',
+        'message' => 'Message',
+        'consent' => 'Privacy policy',
+        'consent_text' => 'I agree that my information may be used to process my request.',
+        'optional' => 'optional',
+        'mail_subject' => 'New request — :type',
+    ],
+
+    'validation' => [
+        'required' => 'The :attribute field is required.',
+        'email' => 'Please enter a valid email address.',
+        'max' => 'The :attribute field must not exceed :max characters.',
+        'accepted' => 'Please accept the privacy policy to continue.',
+    ],
+
+    'footer' => [
+        'about' => 'Shelly solutions distributor in Morocco. Simple devices for a smarter, more efficient and safer home.',
+        'explore' => 'Explore',
+        'company' => 'Company',
+        'support' => 'Help & support',
+        'newsletter_title' => 'Stay in touch',
+        'newsletter_text' => 'Tips, new products and Shelly offers, once a month.',
+        'newsletter_placeholder' => 'Your email address',
+        'newsletter_button' => 'Subscribe',
+        'newsletter_success' => 'Thank you! Your subscription has been registered.',
+        'links' => [
+            'about' => 'About us',
+            'partners' => 'Partners',
+            'reseller' => 'Become a reseller',
+            'careers' => 'Careers',
+            'help' => 'Help centre',
+            'compatibility' => 'Compatibility',
+            'warranty' => 'Warranty',
+            'shipping' => 'Shipping & returns',
+            'privacy' => 'Privacy',
+            'terms' => 'Terms & conditions',
+            'cookies' => 'Cookies',
+        ],
+        'rights' => 'All rights reserved.',
+        'trademark' => 'Shelly® is a registered trademark of Allterco Robotics EOOD.',
+    ],
+];
